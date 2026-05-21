@@ -1,0 +1,218 @@
+{
+  "generatedAt": "2026-05-21T18:27:30.812Z",
+  "summary": {
+    "total": 16,
+    "roundTripPass": 16,
+    "ratioAtLeast2x": 14
+  },
+  "results": [
+    {
+      "name": "минимальный (5 случайных)",
+      "count": 5,
+      "naiveLength": 17,
+      "compactLength": 8,
+      "ratio": 2.125,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "71,111,152,212,16",
+        "compact": "&!IYx#B#"
+      }
+    },
+    {
+      "name": "минимальный (5 однозначных)",
+      "count": 5,
+      "naiveLength": 9,
+      "compactLength": 8,
+      "ratio": 1.125,
+      "meetsTarget": false,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "1,2,3,4,5",
+        "compact": "&!@O]+q#"
+      }
+    },
+    {
+      "name": "случайные 10",
+      "count": 10,
+      "naiveLength": 35,
+      "compactLength": 12,
+      "ratio": 2.917,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "72,138,57,223,216,36,62,142,158,210",
+        "compact": "+!5^{$p]r',$"
+      }
+    },
+    {
+      "name": "случайные 50",
+      "count": 50,
+      "naiveLength": 181,
+      "compactLength": 33,
+      "ratio": 5.485,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "72,166,263,234,116,260,192,117,11,227,48,238,164,223,208,27…",
+        "compact": "S!Kyi?3@s[AY&^\"9QKY{dgAy3cdqT<'2H"
+      }
+    },
+    {
+      "name": "случайные 100",
+      "count": 100,
+      "naiveLength": 364,
+      "compactLength": 51,
+      "ratio": 7.137,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "72,193,168,245,15,184,21,92,163,244,184,144,157,208,277,114…",
+        "compact": "'\"@yK#M]Eaxcc?aEA-fuJRQp<IZ6]a}I\\g?}qjjF857cLo7+Uj;"
+      }
+    },
+    {
+      "name": "случайные 500",
+      "count": 500,
+      "naiveLength": 1817,
+      "compactLength": 118,
+      "ratio": 15.398,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "72,220,73,256,215,109,150,67,16,261,20,49,150,194,45,254,14…",
+        "compact": "?&xEK]uXRA%gJ@_9nY}*/i/Z}zy=6bOzfU*~sm&TSaBy/Z7Yfv4+Hz2#;fh…"
+      }
+    },
+    {
+      "name": "случайные 1000",
+      "count": 1000,
+      "naiveLength": 3622,
+      "compactLength": 156,
+      "ratio": 23.218,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "72,247,279,267,115,33,279,42,169,278,156,254,143,179,114,94…",
+        "compact": "]+x(m?)0G&>Er+K>i_wK`?u'AVwQTywje\":|HY0n7s\"~#syj)(}a]<R90]a…"
+      }
+    },
+    {
+      "name": "все однозначные (1..9)",
+      "count": 9,
+      "naiveLength": 17,
+      "compactLength": 11,
+      "ratio": 1.545,
+      "meetsTarget": false,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "1,2,3,4,5,6,7,8,9",
+        "compact": "*!i.OofQ##+"
+      }
+    },
+    {
+      "name": "случайные 100 однозначных",
+      "count": 100,
+      "naiveLength": 199,
+      "compactLength": 51,
+      "ratio": 3.902,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "3,9,6,9,1,8,4,1,1,9,9,5,5,5,6,7,8,4,5,8,4,5,1,7,8,4,2,9,2,5…",
+        "compact": "'\"Qg+Ml|-]qan;Zp$iJ\\AjB4PXw$5.2Xo}vk%R.VH{dwkSLZiiA"
+      }
+    },
+    {
+      "name": "все двузначные (10..99)",
+      "count": 90,
+      "naiveLength": 269,
+      "compactLength": 48,
+      "ratio": 5.604,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29…",
+        "compact": "{!~5~A[^?)eR?dmr&Dy@6\\fI='Q_iuqSj{.66dx\"2)!{g}e3"
+      }
+    },
+    {
+      "name": "случайные 100 двузначных",
+      "count": 100,
+      "naiveLength": 299,
+      "compactLength": 51,
+      "ratio": 5.863,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "31,10,36,96,74,64,81,97,61,13,48,29,48,54,85,31,93,48,79,76…",
+        "compact": "'\"|ak&N0<!v\"@4d7~Ns`XEj}<Nit4G}Ko}vk%R.VH{dwkSLZiiA"
+      }
+    },
+    {
+      "name": "все трёхзначные (100..300)",
+      "count": 201,
+      "naiveLength": 803,
+      "compactLength": 76,
+      "ratio": 10.566,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "100,101,102,103,104,105,106,107,108,109,110,111,112,113,114…",
+        "compact": ".#yas7\"fxOo?))xt(P>O>A|tfA[+q9ZF}Ysyi_Tg0;4koL0DOe!6Z2XoVJC…"
+      }
+    },
+    {
+      "name": "случайные 100 трёхзначных",
+      "count": 100,
+      "naiveLength": 399,
+      "compactLength": 51,
+      "ratio": 7.824,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "148,119,297,100,176,170,144,277,117,119,276,281,181,190,112…",
+        "compact": "'\"utJC#l,5}b-RG/M(:0%(QFz8r~PmKhs-t<tuRj<ONua-T44j/"
+      }
+    },
+    {
+      "name": "каждое число по 3 раза (900)",
+      "count": 900,
+      "naiveLength": 3275,
+      "compactLength": 150,
+      "ratio": 21.833,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6,7,7,7,8,8,8,9,9,9,10,10…",
+        "compact": "W*H+$x(ky>^1\"Wz3|i@L$$vx~{,0x0p7J\\+2Lwbbb]\"m;{`bXa$.UzPB%-Z…"
+      }
+    },
+    {
+      "name": "1000 одинаковых (300)",
+      "count": 1000,
+      "naiveLength": 3999,
+      "compactLength": 156,
+      "ratio": 25.635,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "300,300,300,300,300,300,300,300,300,300,300,300,300,300,300…",
+        "compact": "]+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!…"
+      }
+    },
+    {
+      "name": "все 300 уникальных",
+      "count": 300,
+      "naiveLength": 1091,
+      "compactLength": 93,
+      "ratio": 11.731,
+      "meetsTarget": true,
+      "roundTripOk": true,
+      "preview": {
+        "naive": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23…",
+        "compact": "3$J3lf{G6`#P=kDcj0Z8a3yV8}Bi_fo\"[)g=elQV01YhoU86WmaWkE[pyvC…"
+      }
+    }
+  ]
+}
